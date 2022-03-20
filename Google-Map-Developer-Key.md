@@ -1,0 +1,5 @@
+- Turn-by-turn navigation in built-in Google Map fragment is directly prohibited by Google. Therefore it is not possible to use it. .However if you have your own Google Developer account (Google Maps API key) you can use it to draw a simple route line on the MiniMap. Please note that it will NOT have any turn-by-turn data like distance to next turn or estimated time of arrival.
+I do not recommend to purchase Google Developer account just for this feature:
+- Google Developer account will cost money for you (a one-off payment) which is reasonable only if you really want to develop android apps.
+- Routing requests cost money. But currently Google provides a 200$ per month free usage for Maps, Routes, and Places every month which should be enough for individual usage.
+Links: [https://developers.google.com/maps/documentation/directions/get-api-key](Get API key), [https://mapsplatform.google.com/pricing/](Pricing). Don't forget to enable Maps API and Directions API in your Google Cloud Console.
